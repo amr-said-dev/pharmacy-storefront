@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Pharmacy | With DR Walaa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">✚ Care Pharmacy</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">products</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">contact us </a>
+        </nav>
+
+        <a href="#contact" class="contact-btn">Contact US </a>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <span class="subtitle">Your Trusted Pharmacy with DR: Walaa</span>
+            <h1> Your Health Comes First</h1>
+           <p>
+    Discover personal care and beauty products
+    at affordable prices, with an easy shopping experience.
+</p>
+            <a href="#products" class="btn">Explore Products →</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85"
+               alt="Personal Care Products">
+               
+        </div>
+    </section>
+
+    <section class="categories">
+        <h2>Shop by Category</h2>
+
+        <div class="category-container">
+            <a href="#products" class="category-card">
+                <div class="category-icon">💊</div>
+                <h3>General Products</h3>
+            </a>
+
+            <a href="#products" class="category-card">
+                <div class="category-icon">🧴</div>
+                <h3>Skincare</h3>
+            </a>
+
+            <a href="#products" class="category-card">
+                <div class="category-icon">🌿</div>
+                <h3>Personal Care</h3>
+            </a>
+
+            <a href="#products" class="category-card">
+                <div class="category-icon">🩺</div>
+                <h3>Other Products</h3>
+            </a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Our Products</h2>
+        <p class="section-desc">
+            Click on any product to view its details and images.
+        </p>
+
+        <div id="loading" class="message">
+            Loading products...
+        </div>
+        <div id="product-container" class="product-container"></div>
+
+        <div id="error" class="message"></div>
+    </section>
+    
+<section class="featured-gallery" id="gallery">
+    <h2>Discover Our Collection</h2>
+    <p class="section-desc">
+        Explore our personal care and beauty essentials.
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=85"
+                alt="Skincare Products"
+                loading="lazy"
+            >
+            <h3>Skincare Essentials</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=85"
+                alt="Beauty Products"
+                loading="lazy"
+            >
+            <h3>Beauty Collection</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=85"
+                alt="Personal Care Products"
+                loading="lazy"
+            >
+            <h3>Personal Care</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=85"
+                alt="Beauty and Skin Care"
+                loading="lazy"
+            >
+            <h3>Beauty & Skin Care</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=85"
+                alt="Face Care Products"
+                loading="lazy"
+            >
+            <h3>Face Care</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=600&q=85"
+                alt="Perfume Products"
+                loading="lazy"
+            >
+            <h3>Fragrance Collection</h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="featured-gallery medicines" id="medicines">
+    <h2>Medicines & Healthcare</h2>
+    <p class="section-desc">
+        Explore our healthcare essentials and pharmacy products.
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=85"
+                alt="Medicine Tablets"
+                loading="lazy"
+            >
+            <h3>Medicines & Tablets</h3>
+            <p>Essential pharmacy products</p>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1550572017-edd951b55104?auto=format&fit=crop&w=600&q=85"
+                alt="Vitamin Supplements"
+                loading="lazy"
+            >
+            <h3>Vitamins & Supplements</h3>
+            <p>Products for nutritional support</p>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=600&q=85"
+                alt="Medical Supplies"
+                loading="lazy"
+            >
+            <h3>Medical Supplies</h3>
+            <p>Everyday healthcare essentials</p>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=600&q=85"
+                alt="Pharmacy Products"
+                loading="lazy"
+            >
+            <h3>First Aid Essentials</h3>
+            <p>Basic first aid supplies</p>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=600&q=85"
+                alt="Pharmacy Medicine"
+                loading="lazy"
+            >
+            <h3>Healthcare Products</h3>
+            <p>Products for everyday care</p>
+        </div>
+
+        <div class="gallery-card">
+            <img
+                src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=600&q=85"
+                alt="Medicine Packaging"
+                loading="lazy"
+            >
+            <h3>Pharmacy Essentials</h3>
+            <p>Your everyday pharmacy needs</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="offers" id="offers">
+    <div class="offer-text">
+        <span>Your Self-Care Matters</span>
+        <h2>Choose Your Favorite Products</h2>
+        <p>Discover our collection of personal care products.</p>
+        <a href="#products" class="btn">Explore Products →</a>
+    </div>
+
+        <div class="offer-icon">🌿</div>
+    </section>
+
+    <footer id="contact">
+    <div>
+        <a href="#home" class="footer-logo">✚ Care Pharmacy</a>
+        <p>Your health matters, and your care is our priority.</p>
+    </div>
+
+    <div>
+        <h3>Contact Us</h3>
+        <p>DR.Walaa Number : 01556816850</p>
+        <h3>Delivery Hotline: 19999</h3>
+       <p>Delivery Number: </p>
+    </div>
+
+    <p class="copyright">
+        © 2026 Care Pharmacy - All Rights Reserved
+    </p>
+   
+    <h1 class="dr1"> <span>✚</span> DR: <span>Walaa</span>  pharmacy </h1>
+</footer>
+
+
+</body>
+</html>
