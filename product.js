@@ -5,7 +5,7 @@ const loading = document.getElementById("loading");
 const error = document.getElementById("error");
 const details = document.getElementById("product-details");
 
-// قائمة الأدوية الثابتة المتطابقة تماماً مع الصفحة الرئيسية
+
 const medicines = [
     {
         id: 1,
