@@ -3,29 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Care Pharmacy | With DR Walaa</title>
+    <title> | DR.Walaa Pharmacy</title>
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
 </head>
 <body>
 
     <header class="header">
-        <a href="index.html" class="logo">✚ Care Pharmacy</a>
+        <a href="index.html" class="logo">✚  DR.Walaa Pharmacy </a>
 
         <nav>
             <a href="#home">Home</a>
-            <a href="#products">products</a>
+            <a href="#products">Products</a>
             <a href="#offers">Offers</a>
-            <a href="#contact">contact us </a>
+            <a href="#contact">Contact Us</a>
         </nav>
 
-        <a href="#contact" class="contact-btn">Contact US </a>
+        <div class="header-actions" style="display: flex; gap: 10px; align-items: center;">
+            <button id="open-cart-btn" class="contact-btn" style="cursor: pointer;">🛒 Cart (<span id="cart-count">0</span>)</button>
+            <a href="#contact" class="contact-btn">Contact US</a>
+        </div>
     </header>
 
     <section class="hero" id="home">
         <div class="hero-text">
             <span class="subtitle">Your Trusted Pharmacy with DR: Walaa</span>
-            <h1> Your Health Comes First</h1>
+            <h1>Your Health Comes First</h1>
            <p>
     Discover personal care and beauty products
     at affordable prices, with an easy shopping experience.
@@ -72,6 +75,11 @@
         <p class="section-desc">
             Click on any product to view its details and images.
         </p>
+
+        <!-- شريط البحث المضاف -->
+        <div class="search-container" style="text-align: center; margin-bottom: 20px;">
+            <input type="text" id="search-input" placeholder="Search medicines, vitamins..." style="padding: 10px 20px; width: 100%; max-width: 400px; border-radius: 20px; border: 1px solid #ccc; outline: none;">
+        </div>
 
         <div id="loading" class="message">
             Loading products...
@@ -228,6 +236,19 @@
         <div class="offer-icon">🌿</div>
     </section>
 
+    <!-- نافذة سلة المشتريات المنبثقة (Cart Modal) -->
+    <div id="cart-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1000; justify-content:center; align-items:center;">
+        <div style="background:white; padding:20px; width:90%; max-width:400px; border-radius:10px; position:relative;">
+            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #ddd; padding-bottom:10px; margin-bottom:15px;">
+                <h3>Shopping Cart</h3>
+                <button id="close-cart-btn" style="background:none; border:none; font-size:1.5rem; cursor:pointer;">&times;</button>
+            </div>
+            <ul id="cart-items-list" style="list-style:none; max-height:200px; overflow-y:auto; margin-bottom:15px;"></ul>
+            <div style="font-weight:bold; font-size:1.1rem; margin-bottom:15px;">Total: $<span id="cart-total-price">0.00</span></div>
+            <button onclick="alert('Order submitted successfully! Hotline: 19999');" style="width:100%; background:#00796b; color:white; border:none; padding:10px; border-radius:5px; cursor:pointer; font-weight:bold;">Checkout</button>
+        </div>
+    </div>
+
     <footer id="contact">
     <div>
         <a href="#home" class="footer-logo">✚ Care Pharmacy</a>
@@ -238,16 +259,15 @@
         <h3>Contact Us</h3>
         <p>DR.Walaa Number : 01556816850</p>
         <h3>Delivery Hotline: 19999</h3>
-       <p>Delivery Number: </p>
+       <p>Delivery Number: 01009543018</p>
     </div>
 
     <p class="copyright">
         © 2026 Care Pharmacy - All Rights Reserved
     </p>
    
-    <h1 class="dr1"> <span>✚</span> DR: <span>Walaa</span>  pharmacy </h1>
+    <h1 class="dr1"> <span>✚</span> DR: <span>Walaa</span> pharmacy </h1>
 </footer>
-
 
 </body>
 </html>
